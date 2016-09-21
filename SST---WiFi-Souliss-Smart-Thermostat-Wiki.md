@@ -1,5 +1,5 @@
 ### **HOW TO COMPILE AND LOAD SKETCH ON YOUR SST in 8 steps**  
->_tested on Windows10 with Arduino 1.6.10 & 1.6.11 on 21-09-16 by  mcbittech_  
+>_tested on Windows10 with Arduino IDE 1.6.10 & 1.6.11 on 21-09-16 by  mcbittech_  
 >_this guide require about 15min_
 
 
